@@ -4,9 +4,14 @@ on:
   pull_request_target:
     types: [opened, synchronize, reopened, edited]
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   auto-merge:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: github.actor == 'ioBroker-Bot'
 
     permissions:
@@ -15,6 +20,7 @@ jobs:
 
     steps:
       - name: Auto-merge ioBroker-Bot PRs
+        timeout-minutes: 25
         uses: iobroker-bot-orga/action-automerge-iobroker-bot@v1
         with:
           github-token: ${{ secrets.AUTO_MERGE_TOKEN_IOBROKER_BOT }}
