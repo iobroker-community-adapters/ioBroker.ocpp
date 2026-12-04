@@ -7,6 +7,7 @@ import * as utils from '@iobroker/adapter-core';
 import { getConnectorObjects, deviceObjects } from './lib/states';
 import type { OcppClientConnection } from './lib/ocpp-server';
 import { OcppServer } from './lib/ocpp-server';
+import { registerUsedResource } from './lib/usedResources';
 import type {
     AuthorizeRequest,
     AuthorizeResponse,
@@ -314,6 +315,7 @@ class Ocpp extends utils.Adapter {
             await this.server.listen(port);
 
             this.log.info(`Server listening on port ${port} (${tlsOptions ? 'wss://' : 'ws://'})`);
+            void registerUsedResource(this, 'tcpPort', { port });
 
             this.server.onClientError = (client, action, error): void => {
                 this.log.error(
