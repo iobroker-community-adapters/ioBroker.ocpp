@@ -80,6 +80,7 @@ Adapter zur lokalen Einbindung und Steuerung von OCPP 1.6-J kompatiblen Wallboxe
 -->
 
 ### **WORK IN PROGRESS**
+* (@GermanBluefox) Genutzten Port an js-controller 8 melden (#134)
 * (meistermopper) @iobroker/testing auf 6.3.4 aktualisiert (#132)
 
 ### 1.1.0 (2026-11-22)
