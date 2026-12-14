@@ -45,7 +45,9 @@ jobs:
     strategy:
       matrix:
         node-version: [22.x, 24.x, 26.x]
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # Temporarily removed macos-latest due to GitHub arm64 runner capacity outages
+        # (agreed in internal ioBroker dev discussion; see community/discussions/211885)
+        os: [ubuntu-latest, windows-latest]
         
     steps:
       - uses: ioBroker/testing-action-adapter@v1
