@@ -80,6 +80,7 @@ Adapter zur lokalen Einbindung und Steuerung von OCPP 1.6-J kompatiblen Wallboxe
 -->
 
 ### **WORK IN PROGRESS**
+* (meistermopper) Obsoleten patch-ps-tree-Workaround entfernt (behoben in dev-server 0.9.1)
 * (meistermopper) macos-latest CI-Runner temporär wegen GitHub-Ausfällen deaktiviert
 * (@GermanBluefox) Genutzten Port an js-controller 8 melden (#134)
 * (meistermopper) @iobroker/testing auf 6.3.4 aktualisiert (#132)
