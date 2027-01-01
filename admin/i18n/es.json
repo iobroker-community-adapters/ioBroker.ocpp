@@ -1,6 +1,6 @@
 {
     "authentication": "Autenticación",
-    "password": "Clave",
+    "password": "Contraseña",
     "port": "Puerto de servicio",
     "stripLeadingSlash": "Eliminar la barra inicial (/) de los ID de puntos de carga",
     "stripLeadingSlashHelp": "Actívelo para nuevas instalaciones o compatibilidad con Node-RED. Déjelo desactivado para conservar los ID de objetos existentes.",
